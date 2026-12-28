@@ -1,7 +1,0 @@
-User-agent: *
-Allow: /
-Allow: /note/
-
-# Daftarkan kedua sitemap agar crawler tahu ada dua peta situs terpisah
-Sitemap: https://azhar457.github.io/sitemap.xml
-Sitemap: https://azhar457.github.io/note/sitemap.xml
